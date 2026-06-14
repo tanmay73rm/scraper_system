@@ -1,0 +1,5 @@
+streamlit>=1.32.0
+selenium>=4.20.0
+undetected-chromedriver>=3.5.5
+webdriver-manager>=4.0.1
+openpyxl>=3.1.2
