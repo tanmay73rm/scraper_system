@@ -30,7 +30,7 @@ import tempfile
 import datetime
 import streamlit as st
 
-from scrapers import jcpenney, nordstrom, target, walmart, kohls
+from scrapers import jcpenney, nordstrom, target, walmart, kohls, bloomingdales
 
 # ── Page config ──────────────────────────────────────────────────────────────
 st.set_page_config(
@@ -69,6 +69,11 @@ BRANDS = {
         "module": kohls,
         "needs_uc": True,
         "notes": "Fresh Chrome driver per URL with homepage warm-up. 60-second cooldown between URLs.",
+    },
+    "Bloomingdale's": {
+        "module": bloomingdales,
+        "needs_uc": True,
+        "notes": "Akamai-protected. Fresh Chrome driver per URL with homepage warm-up. 60-second cooldown between URLs.",
     },
 }
 
